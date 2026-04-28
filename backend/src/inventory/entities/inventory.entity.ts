@@ -1,4 +1,4 @@
-import { Column, Entity, PrimaryGeneratedColumn } from "typeorm";
+import { Column, Entity, PrimaryGeneratedColumn, CreateDateColumn} from "typeorm";
 
 @Entity()
 export class InventoryItem {
@@ -29,10 +29,10 @@ export class InventoryItem {
     @Column({type: "boolean"})
     isActive!: boolean
 
-    @Column({type: "datetime", nullable: false, default: new Date()})
-    createdAt!: Date
+    @CreateDateColumn()
+    createdAt!: Date;
 
-    @Column({type: "datetime", nullable: false, default: new Date()})
-    updatedAt!: Date
+    @CreateDateColumn()
+    updatedAt!: Date;
 
 }

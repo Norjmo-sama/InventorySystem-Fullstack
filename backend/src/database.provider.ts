@@ -8,13 +8,11 @@ export const databaseProviders = [
       const dataSource = new DataSource({
         type: 'mysql',
         host: 'localhost',
-        port: 3306,
+        port: 10955,
         username: 'tiger',
         password: 'AGoodPassword',
-        database: 'test',
-        entities: [
-            __dirname + '/../**/*.entity{.ts,.js}',
-        ],
+        database: 'inventory',
+        entities: [__dirname + '/**/*.entity{.ts,.js}'],
         synchronize: true,
       });
 

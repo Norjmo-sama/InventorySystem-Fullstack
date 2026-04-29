@@ -1,0 +1,31 @@
+import Image from 'next/image';
+export default function ProductionCard () {
+    return (
+        <article className="flex flex-col max-w-70">
+            <div className="border-b border-stone-200 ng-stone-100 p-4">
+                <div className="relative mx-auto flex h-35 w-full items-center justify-center bg-white rounded-lg">
+                    <Image src="https://placehold.co/600x400/png" alt="Product Description" width={180} height={120}></Image>
+                </div>
+            </div>
+
+            <div className="p-4">
+                <div className="flex justify-between">
+                    <div className="flex flez-col">
+                        <p className="text-sm font-light uppercase tracking-wide text-stone-500">Product</p>
+                        <h3 className="text-lg font-bold text-stone-900">Product Name</h3>
+                    </div>
+                    <div className="flex flez-col">
+                        <p className="rounded-md bg-stone-100 px-2 py-1 text-sm font-bold text-stone-700">$9.99</p>
+                    </div>
+                </div>
+
+                <p className="text-sm leading-5 text-stone-600">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Optio placeat asperiores iusto maxime consectetur ipsam id. Adipisci inventore laboriosam magni eius? Eligendi dolor debitis reiciendis alias nulla ab facilis animi.</p>
+
+                <div className="flex items-center justify-between rounded-lg bg-stone-50 px-3 py-2 text-sm">
+                    <span className="font-medium text-stone-900">Availability</span>
+                    <span>In Store</span>
+                </div>
+            </div>
+        </article>
+    )
+}
